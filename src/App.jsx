@@ -1,10 +1,12 @@
+import InputComponent from "./InputComponent";
+import citiesName from "./cities.json";
 
 function App() {
  
 
   return (
     <div >
-      test
+      <InputComponent cities={citiesName}/>
     </div>
   );
 }
